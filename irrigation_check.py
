@@ -1,0 +1,30 @@
+# Sabke Dam (Mai'adua LGA, Katsina State) - Simple irrigation & solar check
+
+print("Sabke Dam Irrigation & Solar Check")
+
+ph = float(input("Enter water pH (e.g. 6.8): "))
+turbidity = input("Water clarity (low, medium, high): ").lower()
+sun_hours = float(input("Hours of strong sun today: "))
+
+print("\n--- Check Result ---")
+
+if ph < 6.0:
+    print("pH is low (acidic).")
+elif ph > 7.5:
+    print("pH is high (alkaline).")
+else:
+    print("pH looks normal (6.0 - 7.5).")
+
+if turbidity == "high":
+    print("High silt/dirt: clean pump strainer and check canals.")
+elif turbidity == "medium":
+    print("Medium silt/dirt: monitor water flow.")
+else:
+    print("Low silt/dirt: water looks fairly clear.")
+
+if sun_hours >= 6:
+    print("Good sun today: suitable time for solar water pumping.")
+elif sun_hours >= 3:
+    print("Moderate sun today: pump during peak sunlight.")
+else:
+    print("Low sun today: solar pumping output may be limited.")
