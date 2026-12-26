@@ -1,19 +1,37 @@
+# Irrigation and Water Quality Checker
 
-# Solar Irrigation & Water Quality Check (Sabke Dam)
+My name is Umar Tasiu Shattima. I am from Mai'adua,
+Katsina State. I am learning Python.
 
-An entry-level Python practice project exploring water quality and solar pumping conditions for irrigation around **Sabke Dam** (Mai'adua LGA, Katsina State, Nigeria).
+## Why I made it
+Farmers near Sabke Dam told us petrol for pump is
+too costly. They also guess when to irrigate.
+I made this small program to practice Python and
+to think about this problem.
 
-## Overview
-This project is part of my early learning journey combining chemistry, clean energy, and programming to think about practical agricultural challenges. The current script takes simple inputs—water `pH`, water clarity (`turbidity`), and `sun_hours`—and prints basic rule-based checks.
+## How it works
+You enter pH of water, clarity of water
+(low, medium or high), and hours of sun.
+Then it gives you advice.
 
-## Repository Structure
-- `irrigation_check.py`: Interactive command-line Python script for basic water pH, turbidity, and sun-hour checks.
-- `notes/`: Field notes, observations, and learning thoughts related to irrigation and solar energy.
-- `README.md`: Project summary and usage guide.
+## Example
+pH: 8.4
+Clarity: high
+Sun hours: 3
 
-## How to Run
-Make sure Python 3 is installed, then run:
+It will say pH is high, water has too much mud,
+and sun is low for solar pump.
 
-```bash
-python irrigation_check.py
+## Limitations
+This is my beginner project. I have not tested
+it with farmers yet. It cannot measure pH by
+itself, you must enter the number.
+
+## Next step
+I want to add Hausa language, so farmers can
+understand it. I also want to test it near Sabke Dam.
+
+## What I learned
+I learned input, if/elif/else, and how Chemistry
+is useful in farming.
 
